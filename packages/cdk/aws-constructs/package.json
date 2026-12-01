@@ -35,7 +35,7 @@
 	"devDependencies": {
 		"@lacolombemons/tsconfig": "workspace:^",
 		"@types/node": "^26",
-		"aws-cdk-lib": "2.277.0",
+		"aws-cdk-lib": "2.278.0",
 		"constructs": "^10.8.1",
 		"esbuild": "^0.28.2",
 		"typescript": "~7.0.2",
