@@ -19,7 +19,7 @@
 		"ci": "biome ci ."
 	},
 	"devDependencies": {
-		"@biomejs/biome": "2.6.8",
+		"@biomejs/biome": "2.6.9",
 		"@types/node": "^26",
 		"aws-cdk-lib": "2.277.0",
 		"constructs": "^10.8.1",
