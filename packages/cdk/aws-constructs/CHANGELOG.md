@@ -1,5 +1,19 @@
 # Changelog
 
+## [0.10.0](https://github.com/Eglise-Baptiste-La-Colombe-Mons/cdk-base/compare/cdk-base-v0.9.2...aws-constructs-v0.10.0) (2026-12-17)
+
+
+### Features
+
+* **aws-constructs:** add cloudwatch.AlarmTopic construct ([#39](https://github.com/Eglise-Baptiste-La-Colombe-Mons/cdk-base/issues/39)) ([6da9d02](https://github.com/Eglise-Baptiste-La-Colombe-Mons/cdk-base/commit/6da9d02348a7aaa512604f623c9efa5ec343282c))
+
+
+### Dependencies
+
+* **node:** bump aws-cdk-lib from 2.277.0 to 2.278.0 in the cdk group ([#33](https://github.com/Eglise-Baptiste-La-Colombe-Mons/cdk-base/issues/33)) ([c2c8ab9](https://github.com/Eglise-Baptiste-La-Colombe-Mons/cdk-base/commit/c2c8ab92ea27d0ba7463ea57657507c1544f2229))
+* **node:** bump vite from 8.3.8 to 8.4.3 ([#37](https://github.com/Eglise-Baptiste-La-Colombe-Mons/cdk-base/issues/37)) ([2b01ad3](https://github.com/Eglise-Baptiste-La-Colombe-Mons/cdk-base/commit/2b01ad32d4e85ddb755ef89a08b0d01b0e73f980))
+* **node:** bump vitest from 5.1.1 to 5.1.2 ([#36](https://github.com/Eglise-Baptiste-La-Colombe-Mons/cdk-base/issues/36)) ([53975d4](https://github.com/Eglise-Baptiste-La-Colombe-Mons/cdk-base/commit/53975d4b7fa1b731fdbe673f55b13d2b86d63dde))
+
 ## [0.9.2](https://github.com/Eglise-Baptiste-La-Colombe-Mons/cdk-base/compare/cdk-base-v0.9.1...aws-constructs-v0.9.2) (2026-11-25)
 
 
