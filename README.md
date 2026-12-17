@@ -21,8 +21,8 @@ Chaque construct étend la ressource `aws-cdk-lib` correspondante. Les défauts 
 `src/<service>/<construct>.ts`. Une prop passée remplace entièrement le défaut, sans fusion
 (`bundling: {sourceMap: true}` perd `minify: true`).
 
-- **Logical IDs** : les log groups créés par `lambda.NodejsFunction` et `apigatewayv2.HttpApi` sont frères de la
-  ressource (`<id>LogGroup`, `<id>AccessLogs`), pas enfants. `cloudfront.SecurityHeadersPolicy` est la ressource
+- **Logical IDs** : les log groups créés par `lambda.NodejsFunction` et `apigatewayv2.HttpApi`, et les alarmes de
+  `cloudwatch.AlarmTopic`, sont frères de la ressource (`<id>LogGroup`, `<id>AccessLogs`), pas enfants. `cloudfront.SecurityHeadersPolicy` est la ressource
   elle-même. Remplacer une ressource existante par le construct, avec le même id, ne la recrée donc pas.
 - **`dynamodb.Table` / `EphemeralTable`** : pas de `tableName` (nom généré, passé au code par variable
   d'environnement). Migrer depuis `aws_dynamodb.Table` ou retirer un `tableName` remplace la table : migrer les
@@ -35,6 +35,9 @@ Chaque construct étend la ressource `aws-cdk-lib` correspondante. Les défauts 
 - **`apigatewayv2.HttpApi`** : le throttling et les logs d'accès sont posés sur le `CfnStage` du stage `$default`.
   Avec `createDefaultStage: false`, ces props lèvent une erreur.
 - **`s3.Bucket`** : accès public bloqué, SSL et TLS 1.2 imposés, non configurables.
+- **`cloudwatch.AlarmTopic`** : topic SNS des alarmes, avec un abonnement email optionnel (`email`).
+  `alarmOnHttpApiServerErrors(id, httpApi)` et `alarmOnFunctionFailures(fn)` (erreurs et throttling, ids
+  `<fn>ErrorsAlarm` et `<fn>ThrottlesAlarm`) alarment dès la première occurrence sur 5 minutes (`period`).
 
 ## Règles
 
